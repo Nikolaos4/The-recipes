@@ -1,0 +1,11 @@
+button {
+    border-radius: 8px;
+    background-color: cornflowerblue;
+    color:aliceblue;
+    font-weight: 1000;
+    
+    transition: transform .3s ease-in-out;
+}
+button:hover {
+    transform: scale(1.2);
+}

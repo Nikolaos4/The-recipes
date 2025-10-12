@@ -1,0 +1,72 @@
+body {
+    background: rgb(226, 180, 166);
+    margin: 0;
+    padding: 0;
+}
+
+.title {
+    font-family: 'Kunstler Script';
+    text-align: center;
+    font-size: 80px;
+    font-weight: 700;
+    color: rgb(59, 86, 220);
+    margin-bottom: 20px;
+}
+
+.ice_container {
+    max-width: 1200px;
+    margin: 0 auto;
+    min-height: 100vh;
+    border-radius: 25px;
+    background: white;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    position: relative; /* Для позиционирования фонового изображения*/
+    overflow: hidden; /*Скрывает все то, что выйдет за пределы контейнера*/
+}
+
+.fon-photo {
+    width: 100%; /*размер родительского контейнера*/
+    height: 100%;/*размер родительского контейнера*/    
+    object-fit: cover; /* Фоновое изображение растягивается, сохраняя пропорции. Ключевая строка для обозначения фона*/
+    position: absolute;/*Позиционирование относительно главного конейнера*/
+    top: 0; /*Привязывание верхнего края фона к верхнему краю контейнера */
+    left: 0; /*Привязывание левого края фона к верхнему краю контейнера */
+    z-index: 1; /* Фон находится позади */
+    border-radius: 25px;
+}
+
+.photo-container {
+    background: rgb(94, 101, 203); /* Фон для блока с фотографиями */
+    position: relative; /* Для корректного наложения поверх фона */
+    z-index: 2; /* Контейнер поверх фона */
+    display: flex; /* Flexbox для расположения фотографий */
+    justify-content: center; /* Центрирование по горизонтали */
+    align-items: center; /* Центрирование по вертикали */
+    gap: 20px; /* Расстояние между фотографиями */
+    min-height: 100%; /* Устанавливаем высоту контейнера равной родителю */
+    border-radius: 25px; /* Закругленные углы для фона блока */
+    padding: 15px; /* Внутренний отступ для визуального пространства */
+    margin-bottom: 40px;
+}
+
+.photo {
+    width: 360px;
+    height: 360px;
+    border-radius: 25px;
+    object-fit: cover; /* Изображения масштабируются корректно */
+    border: 8px solid #cdd6d6;
+}
+
+.text-container {
+    z-index: 2;
+    position: relative;
+    margin: 0 auto;
+    width: 1150px;
+    height: 400px;
+    margin-bottom: 40px;
+}
+
+.text {
+    padding: 2px 10px 0px;
+}
+/* Сделай что-то вроде таблицы напротив инградиентов, с соответсвующими картинками и количеством под ними */
